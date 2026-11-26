@@ -1,0 +1,675 @@
+Panels:
+  - Class: rviz/Displays
+    Help Height: 78
+    Name: Displays
+    Property Tree Widget:
+      Expanded:
+        - /Global Options1
+        - /Status1
+        - /TF1
+        - /TF1/Frames1
+        - /TF1/Tree1
+        - /LINK0 RoomMarker1/Status1
+        - /LINK0 RoomMarker1/Namespaces1
+        - /LINK3 RoomMarker1/Status1
+        - /LINK3 RoomMarker1/Namespaces1
+        - /LINK0Cam1/Status1
+      Splitter Ratio: 0.4154135286808014
+    Tree Height: 834
+  - Class: rviz/Selection
+    Name: Selection
+  - Class: rviz/Tool Properties
+    Expanded:
+      - /2D Pose Estimate1
+      - /2D Nav Goal1
+      - /Publish Point1
+    Name: Tool Properties
+    Splitter Ratio: 0.5886790156364441
+  - Class: rviz/Views
+    Expanded:
+      - /Current View1
+      - /Current View1/Focal Point1
+    Name: Views
+    Splitter Ratio: 0.5
+  - Class: rviz/Time
+    Name: Time
+    SyncMode: 0
+    SyncSource: LINK0
+Preferences:
+  PromptSaveOnExit: true
+Toolbars:
+  toolButtonStyle: 2
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Alpha: 0.5
+      Cell Size: 1
+      Class: rviz/Grid
+      Color: 160; 160; 164
+      Enabled: true
+      Line Style:
+        Line Width: 0.029999999329447746
+        Value: Lines
+      Name: Grid
+      Normal Cell Count: 0
+      Offset:
+        X: 0
+        Y: 0
+        Z: 0
+      Plane: XY
+      Plane Cell Count: 10
+      Reference Frame: <Fixed Frame>
+      Value: true
+    - Alpha: 1
+      Class: osrt_rviz/OpensimRTModelDisplay
+      Collision Enabled: false
+      Enabled: true
+      Links:
+        All Links Enabled: true
+        Expand Joint Details: false
+        Expand Link Details: false
+        Expand Tree: false
+        Link Tree Style: Links in Alphabetic Order
+        link_0:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        link_1:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        link_2:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        link_3:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        link_4:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        link_5:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        link_6:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        link_7:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+      Name: VIO OpensimRTModelDisplay
+      Osim model geometries path: /srv/shared/iiwa__/Geometry
+      Osim model path: /srv/shared/iiwa__/iiwa14.osim_custom.osim
+      TF Prefix: ik
+      Update Interval: 0
+      Value: true
+      Visual Enabled: true
+    - Class: rviz/TF
+      Enabled: true
+      Filter (blacklist): ""
+      Filter (whitelist): ""
+      Frame Timeout: 150000
+      Frames:
+        All Enabled: false
+        R_correction:
+          Value: false
+        adj_map:
+          Value: false
+        base_rotation:
+          Value: false
+        ik/link_0:
+          Value: false
+        ik/link_1:
+          Value: false
+        ik/link_2:
+          Value: false
+        ik/link_3:
+          Value: false
+        ik/link_4:
+          Value: false
+        ik/link_5:
+          Value: false
+        ik/link_6:
+          Value: false
+        ik/link_7:
+          Value: false
+        imu/link_0:
+          Value: true
+        imu/link_3:
+          Value: true
+        imu_R_GiGo_original:
+          Value: false
+        imu_R_GoGi_original:
+          Value: false
+        imu_ref_ori:
+          Value: false
+        imu_ref_ori_inv:
+          Value: false
+        link_0/camera0:
+          Value: false
+        link_0BS:
+          Value: false
+        link_0R0:
+          Value: false
+        link_0R0_:
+          Value: false
+        link_0_accel_frame:
+          Value: false
+        link_0_accel_optical_frame:
+          Value: false
+        link_0_bottom_screw_frame:
+          Value: false
+        link_0_gyro_frame:
+          Value: false
+        link_0_imu_optical_frame:
+          Value: false
+        link_0_infra1_frame:
+          Value: false
+        link_0_infra1_optical_frame:
+          Value: false
+        link_0_infra2_frame:
+          Value: false
+        link_0_infra2_optical_frame:
+          Value: false
+        link_0_link:
+          Value: false
+        link_0_localmap:
+          Value: false
+        link_0_parent:
+          Value: false
+        link_0_room:
+          Value: false
+        link_3/camera0:
+          Value: false
+        link_3BS:
+          Value: false
+        link_3R0:
+          Value: false
+        link_3R0_:
+          Value: false
+        link_3_accel_frame:
+          Value: false
+        link_3_accel_optical_frame:
+          Value: false
+        link_3_bottom_screw_frame:
+          Value: false
+        link_3_gyro_frame:
+          Value: false
+        link_3_imu_optical_frame:
+          Value: false
+        link_3_infra1_frame:
+          Value: false
+        link_3_infra1_optical_frame:
+          Value: false
+        link_3_infra2_frame:
+          Value: false
+        link_3_infra2_optical_frame:
+          Value: false
+        link_3_link:
+          Value: false
+        link_3_localmap:
+          Value: false
+        link_3_parent:
+          Value: false
+        link_3_room:
+          Value: false
+        map:
+          Value: false
+        opensim_frame:
+          Value: false
+        room:
+          Value: false
+        vicon/ik/link_0:
+          Value: false
+        vicon/ik/link_1:
+          Value: false
+        vicon/ik/link_2:
+          Value: false
+        vicon/ik/link_3:
+          Value: false
+        vicon/ik/link_4:
+          Value: false
+        vicon/ik/link_5:
+          Value: false
+        vicon/ik/link_6:
+          Value: false
+        vicon/ik/link_7:
+          Value: false
+        world:
+          Value: false
+      Marker Alpha: 1
+      Marker Scale: 1
+      Name: TF
+      Show Arrows: true
+      Show Axes: true
+      Show Names: true
+      Tree:
+        map:
+          adj_map:
+            {}
+          opensim_frame:
+            R_correction:
+              {}
+            base_rotation:
+              {}
+            ik/link_0:
+              {}
+            ik/link_1:
+              {}
+            ik/link_2:
+              {}
+            ik/link_3:
+              {}
+            ik/link_4:
+              {}
+            ik/link_5:
+              {}
+            ik/link_6:
+              {}
+            ik/link_7:
+              {}
+            imu_R_GiGo_original:
+              {}
+            imu_R_GoGi_original:
+              {}
+            imu_ref_ori:
+              {}
+            imu_ref_ori_inv:
+              {}
+            link_0BS:
+              {}
+            link_0R0:
+              {}
+            link_0R0_:
+              {}
+            link_3BS:
+              {}
+            link_3R0:
+              {}
+            link_3R0_:
+              {}
+            vicon/ik/link_0:
+              {}
+            vicon/ik/link_1:
+              {}
+            vicon/ik/link_2:
+              {}
+            vicon/ik/link_3:
+              {}
+            vicon/ik/link_4:
+              {}
+            vicon/ik/link_5:
+              {}
+            vicon/ik/link_6:
+              {}
+            vicon/ik/link_7:
+              {}
+          room:
+            link_0_localmap:
+              imu/link_0:
+                link_0/camera0:
+                  {}
+                link_0_parent:
+                  link_0_bottom_screw_frame:
+                    link_0_link:
+                      link_0_accel_frame:
+                        link_0_accel_optical_frame:
+                          {}
+                      link_0_gyro_frame:
+                        link_0_imu_optical_frame:
+                          {}
+                      link_0_infra1_frame:
+                        link_0_infra1_optical_frame:
+                          link_0_room:
+                            {}
+                      link_0_infra2_frame:
+                        link_0_infra2_optical_frame:
+                          {}
+            link_3_localmap:
+              imu/link_3:
+                link_3/camera0:
+                  {}
+                link_3_parent:
+                  link_3_bottom_screw_frame:
+                    link_3_link:
+                      link_3_accel_frame:
+                        link_3_accel_optical_frame:
+                          {}
+                      link_3_gyro_frame:
+                        link_3_imu_optical_frame:
+                          {}
+                      link_3_infra1_frame:
+                        link_3_infra1_optical_frame:
+                          link_3_room:
+                            {}
+                      link_3_infra2_frame:
+                        link_3_infra2_optical_frame:
+                          {}
+          world:
+            {}
+      Update Interval: 0
+      Value: true
+    - Alpha: 1
+      Class: rviz/RobotModel
+      Collision Enabled: false
+      Enabled: true
+      Links:
+        All Links Enabled: true
+        Expand Joint Details: false
+        Expand Link Details: false
+        Expand Tree: false
+        Link Tree Style: Links in Alphabetic Order
+        link_0_bottom_screw_frame:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+        link_0_link:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        link_0_parent:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+      Name: LINK0 RealSenseCam
+      Robot Description: link_0/robot_description
+      TF Prefix: ""
+      Update Interval: 0
+      Value: true
+      Visual Enabled: true
+    - Alpha: 1
+      Class: rviz/RobotModel
+      Collision Enabled: false
+      Enabled: true
+      Links:
+        All Links Enabled: true
+        Expand Joint Details: false
+        Expand Link Details: false
+        Expand Tree: false
+        Link Tree Style: Links in Alphabetic Order
+        link_3_bottom_screw_frame:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+        link_3_link:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        link_3_parent:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+      Name: LINK3 RealSenseCam
+      Robot Description: link_3/robot_description
+      TF Prefix: ""
+      Update Interval: 0
+      Value: true
+      Visual Enabled: true
+    - Class: rviz/Marker
+      Enabled: true
+      Marker Topic: /link_0/visualization_marker
+      Name: LINK0 RoomMarker
+      Namespaces:
+        basic_shapes: true
+        main_shapes: true
+      Queue Size: 100
+      Value: true
+    - Class: rviz/Marker
+      Enabled: true
+      Marker Topic: /link_3/visualization_marker
+      Name: LINK3 RoomMarker
+      Namespaces:
+        main_shapes: true
+      Queue Size: 100
+      Value: true
+    - Class: rviz/Camera
+      Enabled: true
+      Image Rendering: background and overlay
+      Image Topic: /link_0/cam1/image_raw
+      Name: LINK0Cam
+      Overlay Alpha: 0.5
+      Queue Size: 2
+      Transport Hint: compressed
+      Unreliable: false
+      Value: true
+      Visibility:
+        Grid: true
+        LINK0: true
+        LINK0 RealSenseCam: true
+        LINK0 RoomMarker: true
+        LINK3: true
+        LINK3 RealSenseCam: true
+        LINK3 RoomMarker: true
+        LINK3Cam: true
+        TF: true
+        VICON MarkerArray: true
+        VICON OpensimRTModelDisplay: true
+        VIO OpensimRTModelDisplay: true
+        Value: true
+      Zoom Factor: 1
+    - Class: rviz/Camera
+      Enabled: true
+      Image Rendering: background and overlay
+      Image Topic: /link_3/cam1/image_raw
+      Name: LINK3Cam
+      Overlay Alpha: 0.5
+      Queue Size: 2
+      Transport Hint: compressed
+      Unreliable: false
+      Value: true
+      Visibility:
+        Grid: true
+        LINK0: true
+        LINK0 RealSenseCam: true
+        LINK0 RoomMarker: true
+        LINK0Cam: true
+        LINK3: true
+        LINK3 RealSenseCam: true
+        LINK3 RoomMarker: true
+        TF: true
+        VICON MarkerArray: true
+        VICON OpensimRTModelDisplay: true
+        VIO OpensimRTModelDisplay: true
+        Value: true
+      Zoom Factor: 1
+    - Class: rviz/Image
+      Enabled: true
+      Image Topic: /link_0/cam1/image_raw
+      Max Value: 1
+      Median window: 5
+      Min Value: 0
+      Name: LINK0
+      Normalize Range: true
+      Queue Size: 2
+      Transport Hint: compressed
+      Unreliable: false
+      Value: true
+    - Class: rviz/Image
+      Enabled: true
+      Image Topic: /link_3/cam0/image_raw
+      Max Value: 1
+      Median window: 5
+      Min Value: 0
+      Name: LINK3
+      Normalize Range: true
+      Queue Size: 2
+      Transport Hint: compressed
+      Unreliable: false
+      Value: true
+    - Alpha: 1
+      Class: osrt_rviz/OpensimRTModelDisplay
+      Collision Enabled: false
+      Enabled: true
+      Links:
+        All Links Enabled: true
+        Expand Joint Details: false
+        Expand Link Details: false
+        Expand Tree: false
+        Link Tree Style: Links in Alphabetic Order
+        link_0:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        link_1:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        link_2:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        link_3:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        link_4:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        link_5:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        link_6:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        link_7:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+      Name: VICON OpensimRTModelDisplay
+      Osim model geometries path: /srv/shared/iiwa__/Geometry
+      Osim model path: /srv/shared/iiwa__/iiwa14.osim_custom.osim
+      TF Prefix: vicon/ik
+      Update Interval: 0
+      Value: true
+      Visual Enabled: true
+    - Class: rviz/MarkerArray
+      Enabled: true
+      Marker Topic: /marker_marker
+      Name: VICON MarkerArray
+      Namespaces:
+        C_link_0: true
+        C_link_1: true
+        C_link_2: true
+        C_link_3: true
+        C_link_4: true
+        C_link_5: true
+        C_link_6: true
+        C_link_7: true
+        L_link_0: true
+        L_link_1: true
+        L_link_2: true
+        L_link_3: true
+        L_link_4: true
+        L_link_5: true
+        L_link_6: true
+        L_link_7: true
+        R_link_0: true
+        R_link_1: true
+        R_link_2: true
+        R_link_3: true
+        R_link_4: true
+        R_link_5: true
+        R_link_6: true
+        R_link_7: true
+      Queue Size: 100
+      Value: true
+  Enabled: true
+  Global Options:
+    Background Color: 48; 48; 48
+    Default Light: true
+    Fixed Frame: map
+    Frame Rate: 30
+  Name: root
+  Tools:
+    - Class: rviz/Interact
+      Hide Inactive Objects: true
+    - Class: rviz/MoveCamera
+    - Class: rviz/Select
+    - Class: rviz/FocusCamera
+    - Class: rviz/Measure
+    - Class: rviz/SetInitialPose
+      Theta std deviation: 0.2617993950843811
+      Topic: /initialpose
+      X std deviation: 0.5
+      Y std deviation: 0.5
+    - Class: rviz/SetGoal
+      Topic: /move_base_simple/goal
+    - Class: rviz/PublishPoint
+      Single click: true
+      Topic: /clicked_point
+  Value: true
+  Views:
+    Current:
+      Class: rviz/Orbit
+      Distance: 2.104740619659424
+      Enable Stereo Rendering:
+        Stereo Eye Separation: 0.05999999865889549
+        Stereo Focal Distance: 1
+        Swap Stereo Eyes: false
+        Value: false
+      Field of View: 0.7853981852531433
+      Focal Point:
+        X: -1.3734928369522095
+        Y: 0.16163857281208038
+        Z: 0.6813874244689941
+      Focal Shape Fixed Size: true
+      Focal Shape Size: 0.05000000074505806
+      Invert Z Axis: false
+      Name: Current View
+      Near Clip Distance: 0.009999999776482582
+      Pitch: 0.2997966408729553
+      Target Frame: <Fixed Frame>
+      Yaw: 2.9055981636047363
+    Saved: ~
+Window Geometry:
+  Displays:
+    collapsed: false
+  Height: 1025
+  Hide Left Dock: false
+  Hide Right Dock: false
+  LINK0:
+    collapsed: false
+  LINK0Cam:
+    collapsed: false
+  LINK3:
+    collapsed: false
+  LINK3Cam:
+    collapsed: false
+  QMainWindow State: 000000ff00000000fd00000004000000000000027e000003d2fc020000000afb0000001200530065006c0065006300740069006f006e00000001e10000009b0000005c00fffffffb0000001e0054006f006f006c002000500072006f00700065007200740069006500730200000780000001df00000185000000a3fb000000120056006900650077007300200054006f006f02000001df000002110000018500000122fb000000200054006f006f006c002000500072006f0070006500720074006900650073003203000002880000011d000002210000017afb000000100044006900730070006c00610079007303000003b40000001f0000029d000003cdfb0000002000730065006c0065006300740069006f006e00200062007500660066006500720200000138000000aa0000023a00000294fb00000014005700690064006500530074006500720065006f02000000e6000000d2000003ee0000030bfb0000000c004b0069006e0065006300740200000186000001060000030c00000261fb0000000a004c0049004e004b00300100000014000001ed0000001600fffffffb0000000a004c0049004e004b00330100000207000001df0000001600ffffff00000001000001f1000003d2fc0200000005fb00000010004c0049004e004b003000430061006d0100000014000001f00000001600fffffffb00000010004c0049004e004b003300430061006d010000020a000001dc0000001600fffffffb0000001e0054006f006f006c002000500072006f00700065007200740069006500730100000041000000780000000000000000fb0000000a00560069006500770073000000003b000002b4000000a000fffffffb0000001200530065006c0065006300740069006f006e010000025a000000b200000000000000000000000200000490000000a9fc0100000001fb0000000a00560069006500770073030000004e00000080000002e10000019700000003000005f80000003efc0100000002fb0000000800540069006d00650000000000000005f80000035c00fffffffb0000000800540069006d00650100000000000004500000000000000000000002c2000003d200000004000000040000000800000008fc0000000100000002000000010000000a0054006f006f006c00730000000000ffffffff0000000000000000
+  Selection:
+    collapsed: false
+  Time:
+    collapsed: false
+  Tool Properties:
+    collapsed: false
+  Views:
+    collapsed: false
+  Width: 1853
+  X: 1987
+  Y: 27
