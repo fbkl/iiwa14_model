@@ -1,25 +1,43 @@
 <?xml version="1.0" encoding="UTF-8" ?>
+<!--
+  MARKER POSITIONS IN THIS FILE WERE GENERATED FROM VICON COORDINATES, 2026-11-30.
+
+  All 25 link marker locations were measured, not authored. They were taken from a
+  single labelled vicon frame with the arm held in the 'parked' pose of
+  osrt_ros/config/iiwa14_poses.yaml, and expressed in each marker's parent link
+  frame. They replace the placeholder values that scripts/create_markerset.py
+  writes (three hardcoded guesses, Vec3(0.05, 0.02, +/-0.04), applied identically
+  to every body), which were never a measurement of anything.
+
+  THE ONE ASSUMPTION: the table pose was solved by fitting the four link0 markers,
+  taken to be a 270 mm square lying in link_0's z=0 plane and centred on the base
+  axis. The observed pairwise distances (270.1, 270.8, 271.2, 269.1 mm sides and
+  383.8, 380.8 mm diagonals) agree with a perfect square to about 2 mm, so the
+  square is real. Its CENTRING on the base axis is the assumption. If it is off,
+  every marker here carries the same rigid offset, with no residual to reveal it.
+  Fit residual after the correction: 1.4 mm rms over the four markers.
+
+  FOUND WHILE DOING THIS: link03 and link04 were assigned to the wrong corners of
+  that square, and link04 was off-plane entirely at (-0.135, 0.000, +0.135). The
+  distance pattern disagreed with reality about which corners were diagonal. The
+  measured values below supersede both.
+
+  THE TABLE COORDINATES ARE SESSION STATE, NOT A MEASUREMENT OF THE ROBOT.
+  table_rotation/tx/ty/tz record where the rolling table happened to be on 2026-11-30
+  (yawed 173.411 deg, level to 0.37 deg). Move the table and they are wrong, while
+  everything else in this file stays correct. Re-solve them with
+  Data/claude_tmp/tablefit.py from four fresh link01..link04 positions.
+
+  Regenerating: capture one labelled vicon frame at the 'parked' pose, then rerun
+  the generator. The arm pose was verified independently before writing, by
+  checking each link's observed marker centroid against the model's link origin
+  (60 to 152 mm at 'parked', versus over a metre at zero).
+
+  Claude did this because Frederico was lazy, and he asked me to write this
+  disclaimer too.
+-->
 <OpenSimDocument Version="40600">
 	<Model name="iiwa14">
-		<!-- 
-		CLAUDE TELLS ME I AM GOING TO FORGET WHAT I DID, SO HERE IS A SUMMARY:
-		Your question: the table coordinates are already in ROS convention
-
-Measured earlier: table_tx → vicon +X, table_ty → vicon +Y, table_tz → vicon +Z (up). The joint's parent frame is ground_offset, which is the Z-up frame. So your names are correct as written. The only thing that's permuted is what OpenSim's ground reports, and you never type numbers in that frame.
-
-Worth one comment in the file saying so, since you'll forget by Thursday. PS: hence me writting about it here!!!
-
-The ranges, and a tell
-
-table_rotation   -1.5708 .. 1.5708   clamped=false
-table_tx         -5 .. 5             clamped=true
-table_ty         -1 .. 2             clamped=true     ← leftover
-table_tz         -5 .. 5             clamped=true
-		
-	This was adapted from raquegopal's model and the pelvis became a table. the ground already has a rotation in the first frame, so if we did everything correctly, then the table's coordinates are in the ROS/vicon reference frame
-
-	the room is known, so i guess i can constrain the values a bit more
-		-->
 		<!--The model's ground reference frame.-->
 		<Ground name="ground">
 			<!--The geometry used to display the axes of this Frame.-->
@@ -55,9 +73,9 @@ table_tz         -5 .. 5             clamped=true
 					<!--The mass of the body (kg)-->
 					<mass>30</mass>
 					<!--The location (Vec3) of the mass center in the body frame.-->
-					<mass_center>0.0129 -0.0337 0.555</mass_center>
+					<mass_center>0.0129 -0.033700000000000001 0.55500000000000005</mass_center>
 					<!--The elements of the inertia tensor (Vec6) as [Ixx Iyy Izz Ixy Ixz Iyz] measured about the mass_center and not the body origin.-->
-					<inertia>13.9525 14.5 11.19 -0.98 1.388 1.05</inertia>
+					<inertia>13.952500000000001 14.5 11.19 -0.97999999999999998 1.3879999999999999 1.05</inertia>
 				</Body>
 				<Body name="link_0">
 					<!--The geometry used to display the axes of this Frame.-->
@@ -266,11 +284,11 @@ table_tz         -5 .. 5             clamped=true
 					<coordinates>
 						<Coordinate name="table_rotation">
 							<!--The value of this coordinate before any value has been set. Rotational coordinate value is in radians and Translational in meters.-->
-							<default_value>3.141</default_value>
+							<default_value>3.0266000000000002</default_value>
 							<!--The speed value of this coordinate before any value has been set. Rotational coordinate value is in rad/s and Translational in m/s.-->
 							<default_speed_value>0</default_speed_value>
 							<!--The minimum and maximum values that the coordinate can range between. Rotational coordinate range in radians and Translational in meters.-->
-							<range>-3.14159265 3.14159265</range>
+							<range>-3.1415926500000002 3.1415926500000002</range>
 							<!--Flag indicating whether or not the values of the coordinates should be limited to the range, above.-->
 							<clamped>false</clamped>
 							<!--Flag indicating whether or not the values of the coordinates should be constrained to the current (e.g. default) value, above.-->
@@ -282,11 +300,11 @@ table_tz         -5 .. 5             clamped=true
 						</Coordinate>
 						<Coordinate name="table_tx">
 							<!--The value of this coordinate before any value has been set. Rotational coordinate value is in radians and Translational in meters.-->
-							<default_value>0</default_value>
+							<default_value>0.55269999999999997</default_value>
 							<!--The speed value of this coordinate before any value has been set. Rotational coordinate value is in rad/s and Translational in m/s.-->
 							<default_speed_value>0</default_speed_value>
 							<!--The minimum and maximum values that the coordinate can range between. Rotational coordinate range in radians and Translational in meters.-->
-							<range>-2.6 4.52</range>
+							<range>-2.6000000000000001 4.5199999999999996</range>
 							<!--Flag indicating whether or not the values of the coordinates should be limited to the range, above.-->
 							<clamped>true</clamped>
 							<!--Flag indicating whether or not the values of the coordinates should be constrained to the current (e.g. default) value, above.-->
@@ -298,11 +316,11 @@ table_tz         -5 .. 5             clamped=true
 						</Coordinate>
 						<Coordinate name="table_ty">
 							<!--The value of this coordinate before any value has been set. Rotational coordinate value is in radians and Translational in meters.-->
-							<default_value>0</default_value>
+							<default_value>0.027699999999999999</default_value>
 							<!--The speed value of this coordinate before any value has been set. Rotational coordinate value is in rad/s and Translational in m/s.-->
 							<default_speed_value>0</default_speed_value>
 							<!--The minimum and maximum values that the coordinate can range between. Rotational coordinate range in radians and Translational in meters.-->
-							<range>-5.51 2.81</range>
+							<range>-5.5099999999999998 2.8100000000000001</range>
 							<!--Flag indicating whether or not the values of the coordinates should be limited to the range, above.-->
 							<clamped>true</clamped>
 							<!--Flag indicating whether or not the values of the coordinates should be constrained to the current (e.g. default) value, above.-->
@@ -310,15 +328,15 @@ table_tz         -5 .. 5             clamped=true
 							<!--If specified, the coordinate can be prescribed by a function of time. It can be any OpenSim Function with valid second order derivatives.-->
 							<prescribed_function />
 							<!--Flag indicating whether or not the values of the coordinates should be prescribed according to the function above. It is ignored if the no prescribed function is specified.-->
-							<prescribed>true</prescribed>
+							<prescribed>false</prescribed>
 						</Coordinate>
 						<Coordinate name="table_tz">
 							<!--The value of this coordinate before any value has been set. Rotational coordinate value is in radians and Translational in meters.-->
-							<default_value>0</default_value>
+							<default_value>0.020500000000000001</default_value>
 							<!--The speed value of this coordinate before any value has been set. Rotational coordinate value is in rad/s and Translational in m/s.-->
 							<default_speed_value>0</default_speed_value>
 							<!--The minimum and maximum values that the coordinate can range between. Rotational coordinate range in radians and Translational in meters.-->
-							<range>-0.2 2.99</range>
+							<range>-0.20000000000000001 2.9900000000000002</range>
 							<!--Flag indicating whether or not the values of the coordinates should be limited to the range, above.-->
 							<clamped>true</clamped>
 							<!--Flag indicating whether or not the values of the coordinates should be constrained to the current (e.g. default) value, above.-->
@@ -345,7 +363,6 @@ table_tz         -5 .. 5             clamped=true
 							<translation>0 0 0</translation>
 							<!--Orientation offset (in radians) of this frame in its parent frame, expressed as a frame-fixed x-y-z rotation sequence.-->
 							<orientation>-1.5707963267948966 0 0</orientation>
-
 						</PhysicalOffsetFrame>
 						<PhysicalOffsetFrame name="table_offset">
 							<!--The geometry used to display the axes of this Frame.-->
@@ -365,7 +382,7 @@ table_tz         -5 .. 5             clamped=true
 					</frames>
 					<!--Defines how the child body moves with respect to the parent as a function of the generalized coordinates.-->
 					<SpatialTransform>
-						<!--The Axes for rotation is listed first.-->
+						<!--3 Axes for rotations are listed first.-->
 						<TransformAxis name="rotation1">
 							<!--Names of the coordinates that serve as the independent variables         of the transform function.-->
 							<coordinates>table_rotation</coordinates>
@@ -447,7 +464,7 @@ table_tz         -5 .. 5             clamped=true
 							<!--Path to a Component that satisfies the Socket 'parent' of type C (description: The parent frame to this frame.).-->
 							<socket_parent>/bodyset/table</socket_parent>
 							<!--Translational offset (in meters) of this frame's origin from the parent frame's origin, expressed in the parent frame.-->
-							<translation>-0.074 0 0.95</translation>
+							<translation>-0.073999999999999996 0 0.94999999999999996</translation>
 							<!--Orientation offset (in radians) of this frame in its parent frame, expressed as a frame-fixed x-y-z rotation sequence.-->
 							<orientation>0 0 0</orientation>
 						</PhysicalOffsetFrame>
@@ -846,151 +863,151 @@ table_tz         -5 .. 5             clamped=true
 					<!--Path to a Component that satisfies the Socket 'parent_frame' of type PhysicalFrame (description: The frame to which this station is fixed.).-->
 					<socket_parent_frame>/bodyset/link_0</socket_parent_frame>
 					<!--The fixed location of the station expressed in its parent frame.-->
-					<location>0.135 0.135 0.0</location>
+					<location>0.13588620677965585 0.13557810250239971 -0.001651836215204483</location>
 				</Marker>
 				<Marker name="link02">
 					<!--Path to a Component that satisfies the Socket 'parent_frame' of type PhysicalFrame (description: The frame to which this station is fixed.).-->
 					<socket_parent_frame>/bodyset/link_0</socket_parent_frame>
 					<!--The fixed location of the station expressed in its parent frame.-->
-					<location>0.135 -0.135 0.0</location>
+					<location>0.13504227011778197 -0.13454301850788969 2.4515676264935671e-05</location>
 				</Marker>
 				<Marker name="link03">
 					<!--Path to a Component that satisfies the Socket 'parent_frame' of type PhysicalFrame (description: The frame to which this station is fixed.).-->
 					<socket_parent_frame>/bodyset/link_0</socket_parent_frame>
 					<!--The fixed location of the station expressed in its parent frame.-->
-					<location>-0.135 -0.135 0.0</location>
+					<location>-0.13489532072666754 0.13399867595110398 0.001084805679209766</location>
 				</Marker>
 				<Marker name="link04">
 					<!--Path to a Component that satisfies the Socket 'parent_frame' of type PhysicalFrame (description: The frame to which this station is fixed.).-->
 					<socket_parent_frame>/bodyset/link_0</socket_parent_frame>
 					<!--The fixed location of the station expressed in its parent frame.-->
-					<location>-0.135 0.0 0.135</location>
+					<location>-0.13618898046249206 -0.13509934847253896 0.0006253286322496221</location>
 				</Marker>
 				<Marker name="link11">
 					<!--Path to a Component that satisfies the Socket 'parent_frame' of type PhysicalFrame (description: The frame to which this station is fixed.).-->
 					<socket_parent_frame>/bodyset/link_1</socket_parent_frame>
 					<!--The fixed location of the station expressed in its parent frame.-->
-					<location>0.050000000000000003 0.02 -0.040000000000000001</location>
+					<location>-0.0051713022761520344 -0.09645254389753001 -0.0019664989915608722</location>
 				</Marker>
 				<Marker name="link12">
 					<!--Path to a Component that satisfies the Socket 'parent_frame' of type PhysicalFrame (description: The frame to which this station is fixed.).-->
 					<socket_parent_frame>/bodyset/link_1</socket_parent_frame>
 					<!--The fixed location of the station expressed in its parent frame.-->
-					<location>0.050000000000000003 0.02 0.040000000000000001</location>
+					<location>0.07375139227078098 -0.072165122757774536 0.11191770379185151</location>
 				</Marker>
 				<Marker name="link13">
 					<!--Path to a Component that satisfies the Socket 'parent_frame' of type PhysicalFrame (description: The frame to which this station is fixed.).-->
 					<socket_parent_frame>/bodyset/link_1</socket_parent_frame>
 					<!--The fixed location of the station expressed in its parent frame.-->
-					<location>0.050000000000000003 0 0</location>
+					<location>-0.092723177207102658 -0.02965686692964474 0.1982074176353692</location>
 				</Marker>
 				<Marker name="link21">
 					<!--Path to a Component that satisfies the Socket 'parent_frame' of type PhysicalFrame (description: The frame to which this station is fixed.).-->
 					<socket_parent_frame>/bodyset/link_2</socket_parent_frame>
 					<!--The fixed location of the station expressed in its parent frame.-->
-					<location>0.050000000000000003 0.02 -0.040000000000000001</location>
+					<location>0.079100093072565825 0.013878748185243373 0.044624769414590773</location>
 				</Marker>
 				<Marker name="link22">
 					<!--Path to a Component that satisfies the Socket 'parent_frame' of type PhysicalFrame (description: The frame to which this station is fixed.).-->
 					<socket_parent_frame>/bodyset/link_2</socket_parent_frame>
 					<!--The fixed location of the station expressed in its parent frame.-->
-					<location>0.050000000000000003 0.02 0.040000000000000001</location>
+					<location>-0.087682902840870547 0.17576533666237848 -0.020301614989687005</location>
 				</Marker>
 				<Marker name="link23">
 					<!--Path to a Component that satisfies the Socket 'parent_frame' of type PhysicalFrame (description: The frame to which this station is fixed.).-->
 					<socket_parent_frame>/bodyset/link_2</socket_parent_frame>
 					<!--The fixed location of the station expressed in its parent frame.-->
-					<location>0.050000000000000003 0 0</location>
+					<location>0.065947261437113269 0.17917067571936363 0.0074137029326250409</location>
 				</Marker>
 				<Marker name="link31">
 					<!--Path to a Component that satisfies the Socket 'parent_frame' of type PhysicalFrame (description: The frame to which this station is fixed.).-->
 					<socket_parent_frame>/bodyset/link_3</socket_parent_frame>
 					<!--The fixed location of the station expressed in its parent frame.-->
-					<location>0.050000000000000003 0.02 -0.040000000000000001</location>
+					<location>0.013244844641891573 -0.081458688805749552 0.036075931912051717</location>
 				</Marker>
 				<Marker name="link32">
 					<!--Path to a Component that satisfies the Socket 'parent_frame' of type PhysicalFrame (description: The frame to which this station is fixed.).-->
 					<socket_parent_frame>/bodyset/link_3</socket_parent_frame>
 					<!--The fixed location of the station expressed in its parent frame.-->
-					<location>0.050000000000000003 0.02 0.040000000000000001</location>
+					<location>-0.048010386460060284 0.058179060893405604 0.20795522330054805</location>
 				</Marker>
 				<Marker name="link33">
 					<!--Path to a Component that satisfies the Socket 'parent_frame' of type PhysicalFrame (description: The frame to which this station is fixed.).-->
 					<socket_parent_frame>/bodyset/link_3</socket_parent_frame>
 					<!--The fixed location of the station expressed in its parent frame.-->
-					<location>0.050000000000000003 0 0</location>
+					<location>0.080026208416831501 0.062139235502013418 0.20890068004481432</location>
 				</Marker>
 				<Marker name="link41">
 					<!--Path to a Component that satisfies the Socket 'parent_frame' of type PhysicalFrame (description: The frame to which this station is fixed.).-->
 					<socket_parent_frame>/bodyset/link_4</socket_parent_frame>
 					<!--The fixed location of the station expressed in its parent frame.-->
-					<location>0.050000000000000003 0.02 -0.040000000000000001</location>
+					<location>-0.032621605292833644 -0.029928816512840073 0.099270564972072012</location>
 				</Marker>
 				<Marker name="link42">
 					<!--Path to a Component that satisfies the Socket 'parent_frame' of type PhysicalFrame (description: The frame to which this station is fixed.).-->
 					<socket_parent_frame>/bodyset/link_4</socket_parent_frame>
 					<!--The fixed location of the station expressed in its parent frame.-->
-					<location>0.050000000000000003 0.02 0.040000000000000001</location>
+					<location>-0.07217161473116418 0.15677745521424902 0.051497855811174137</location>
 				</Marker>
 				<Marker name="link43">
 					<!--Path to a Component that satisfies the Socket 'parent_frame' of type PhysicalFrame (description: The frame to which this station is fixed.).-->
 					<socket_parent_frame>/bodyset/link_4</socket_parent_frame>
 					<!--The fixed location of the station expressed in its parent frame.-->
-					<location>0.050000000000000003 0 0</location>
+					<location>0.070224902680098511 0.17666666698503652 0.032615829669381147</location>
 				</Marker>
 				<Marker name="link51">
 					<!--Path to a Component that satisfies the Socket 'parent_frame' of type PhysicalFrame (description: The frame to which this station is fixed.).-->
 					<socket_parent_frame>/bodyset/link_5</socket_parent_frame>
 					<!--The fixed location of the station expressed in its parent frame.-->
-					<location>0.050000000000000003 0.02 -0.040000000000000001</location>
+					<location>-0.024542934273948269 0.085176980623945714 0.072058294671928924</location>
 				</Marker>
 				<Marker name="link52">
 					<!--Path to a Component that satisfies the Socket 'parent_frame' of type PhysicalFrame (description: The frame to which this station is fixed.).-->
 					<socket_parent_frame>/bodyset/link_5</socket_parent_frame>
 					<!--The fixed location of the station expressed in its parent frame.-->
-					<location>0.050000000000000003 0.02 0.040000000000000001</location>
+					<location>0.090253956765871113 0.012377433745162036 0.059776295931865453</location>
 				</Marker>
 				<Marker name="link53">
 					<!--Path to a Component that satisfies the Socket 'parent_frame' of type PhysicalFrame (description: The frame to which this station is fixed.).-->
 					<socket_parent_frame>/bodyset/link_5</socket_parent_frame>
 					<!--The fixed location of the station expressed in its parent frame.-->
-					<location>0.050000000000000003 0 0</location>
+					<location>0.083226620001115803 0.12484688833581511 0.22525495014081354</location>
 				</Marker>
 				<Marker name="link61">
 					<!--Path to a Component that satisfies the Socket 'parent_frame' of type PhysicalFrame (description: The frame to which this station is fixed.).-->
 					<socket_parent_frame>/bodyset/link_6</socket_parent_frame>
 					<!--The fixed location of the station expressed in its parent frame.-->
-					<location>0.050000000000000003 0.02 -0.040000000000000001</location>
+					<location>-0.058326493499889664 -0.09047043302578861 0.022926061668578163</location>
 				</Marker>
 				<Marker name="link62">
 					<!--Path to a Component that satisfies the Socket 'parent_frame' of type PhysicalFrame (description: The frame to which this station is fixed.).-->
 					<socket_parent_frame>/bodyset/link_6</socket_parent_frame>
 					<!--The fixed location of the station expressed in its parent frame.-->
-					<location>0.050000000000000003 0.02 0.040000000000000001</location>
+					<location>0.054308585076868754 -0.096926343147543781 0.0050314004917580979</location>
 				</Marker>
 				<Marker name="link63">
 					<!--Path to a Component that satisfies the Socket 'parent_frame' of type PhysicalFrame (description: The frame to which this station is fixed.).-->
 					<socket_parent_frame>/bodyset/link_6</socket_parent_frame>
 					<!--The fixed location of the station expressed in its parent frame.-->
-					<location>0.050000000000000003 0 0</location>
+					<location>0.0019561974586132513 0.016331141266374694 0.027323569935303299</location>
 				</Marker>
 				<Marker name="link71">
 					<!--Path to a Component that satisfies the Socket 'parent_frame' of type PhysicalFrame (description: The frame to which this station is fixed.).-->
 					<socket_parent_frame>/bodyset/link_7</socket_parent_frame>
 					<!--The fixed location of the station expressed in its parent frame.-->
-					<location>0.050000000000000003 0.02 -0.040000000000000001</location>
+					<location>-0.028445649719806287 -0.071706777493157459 0.10115480874078364</location>
 				</Marker>
 				<Marker name="link72">
 					<!--Path to a Component that satisfies the Socket 'parent_frame' of type PhysicalFrame (description: The frame to which this station is fixed.).-->
 					<socket_parent_frame>/bodyset/link_7</socket_parent_frame>
 					<!--The fixed location of the station expressed in its parent frame.-->
-					<location>0.050000000000000003 0.02 0.040000000000000001</location>
+					<location>0.054254524159913609 -0.12323868787714171 0.087487816988042422</location>
 				</Marker>
 				<Marker name="link73">
 					<!--Path to a Component that satisfies the Socket 'parent_frame' of type PhysicalFrame (description: The frame to which this station is fixed.).-->
 					<socket_parent_frame>/bodyset/link_7</socket_parent_frame>
 					<!--The fixed location of the station expressed in its parent frame.-->
-					<location>0.050000000000000003 0 0</location>
+					<location>0.039692784018803273 -0.0347144942710641 0.10632274831646793</location>
 				</Marker>
 				<Marker name="vio_link_3">
 					<!--Path to a Component that satisfies the Socket 'parent_frame' of type PhysicalFrame (description: The frame to which this station is fixed.).-->
@@ -1002,7 +1019,7 @@ table_tz         -5 .. 5             clamped=true
 					<!--Path to a Component that satisfies the Socket 'parent_frame' of type PhysicalFrame (description: The frame to which this station is fixed.).-->
 					<socket_parent_frame>/bodyset/link_5</socket_parent_frame>
 					<!--The fixed location of the station expressed in its parent frame.-->
-					<location>0 0.1 0.15</location>
+					<location>0 0.10000000000000001 0.14999999999999999</location>
 				</Marker>
 			</objects>
 			<groups />
