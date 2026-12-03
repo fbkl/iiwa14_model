@@ -1,0 +1,14 @@
+!MKR#2
+[Display]
+omarker1
+omarker2
+omarker3
+omarker4
+
+omarker1,omarker2
+omarker1,omarker3
+omarker1,omarker4
+omarker2,omarker3
+omarker2,omarker4
+omarker3,omarker4
+

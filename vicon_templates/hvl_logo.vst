@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<KinematicModel MODEL="hvl_logo" VERSION="3.2">
+	<Parameters>
+		<Parameter NAME="hvlmarker_hvlmarker1_x" VALUE="0" PRIOR="0" HIDDEN="true"/>
+		<Parameter NAME="hvlmarker_hvlmarker1_y" VALUE="0" PRIOR="0" HIDDEN="true"/>
+		<Parameter NAME="hvlmarker_hvlmarker1_z" VALUE="0" PRIOR="0" HIDDEN="true"/>
+		<Parameter NAME="hvlmarker_hvlmarker2_x" VALUE="0" PRIOR="0" HIDDEN="true"/>
+		<Parameter NAME="hvlmarker_hvlmarker2_y" VALUE="0" PRIOR="0" HIDDEN="true"/>
+		<Parameter NAME="hvlmarker_hvlmarker2_z" VALUE="-1291.677978515625" PRIOR="-1291.677978515625" HIDDEN="true"/>
+		<Parameter NAME="hvlmarker_hvlmarker3_x" VALUE="-7.1054273576010019e-15" PRIOR="-7.1054273576010019e-15" HIDDEN="true"/>
+		<Parameter NAME="hvlmarker_hvlmarker3_y" VALUE="332.92819213867188" PRIOR="332.92819213867188" HIDDEN="true"/>
+		<Parameter NAME="hvlmarker_hvlmarker3_z" VALUE="-929.8245849609375" PRIOR="-929.8245849609375" HIDDEN="true"/>
+	</Parameters>
+	<Skeleton RGB="93 93 93">
+		<Segment NAME="hvlmarker" OPACITY="255" BOUNDS="-129.167801 -129.167801 -1291.67798 129.167801 129.167801 0" MASS="0" MASS-CENTRE="0 0 0" INERTIA="0 0 0" RGB="255 164 0" HIDDEN="false" DRAW-END-RATIO="1" DRAW-HEIGHT="0.5" DRAW-TWIST="0" DRAW-WIDTH="0.5" DRAW-STYLE="box" DRAW-SHADING="shaded-smooth">
+			<JointFree NAME="World_hvlmarker" PRE-ORIENTATION="0 0 0" PRE-POSITION="0 0 0" INVERSE-POST-ORIENTATION="0 0 0" INVERSE-POST-POSITION="0 0 0" MEAN="0 0 0 0 0 0" COVARIANCE="2.464900016784668 0 0 0 0 0 0 2.464900016784668 0 0 0 0 0 0 246.49000549316406 0 0 0 0 0 0 1000000 0 0 0 0 0 0 1000000 0 0 0 0 0 0 1000000" T="* * * * * *" SIGNS="+ + + + + +" RANGE-CENTRING-STATE="0 0 0 0 0 0" RANGE-MATRIX="29.60881233215332 0 0 0 0 0 0 29.60881233215332 0 0 0 0 0 0 29.60881233215332 0 0 0 0 0 0 100000000 0 0 0 0 0 0 100000000 0 0 0 0 0 0 100000000">
+				<JointTemplate MEAN="0 0 0 0 0 0" COVARIANCE="2.464900016784668 0 0 0 0 0 0 2.464900016784668 0 0 0 0 0 0 246.49000549316406 0 0 0 0 0 0 1000000 0 0 0 0 0 0 1000000 0 0 0 0 0 0 1000000" TPOSE-MEAN="0 0 0 0 0 0" TPOSE-COVARIANCE="0.10000000149011612 0 0 0 0 0 0 0.10000000149011612 0 0 0 0 0 0 0.10000000149011612 0 0 0 0 0 0 0.10000000149011612 0 0 0 0 0 0 0.10000000149011612 0 0 0 0 0 0 0.10000000149011612" PRE-ORIENTATION="0 0 0" PRE-POSITION="0 0 0" INVERSE-POST-ORIENTATION="0 0 0" INVERSE-POST-POSITION="0 0 0"/>
+			</JointFree>
+		</Segment>
+	</Skeleton>
+	<MarkerSet>
+		<Markers>
+			<Marker NAME="hvlmarker1" RADIUS="12.5" RGB="255 164 0" STATUS="required" VIEW-ANGLE="0"/>
+			<Marker NAME="hvlmarker2" RADIUS="12.5" RGB="255 164 0" STATUS="required" VIEW-ANGLE="0"/>
+			<Marker NAME="hvlmarker3" RADIUS="12.5" RGB="255 164 0" STATUS="required" VIEW-ANGLE="0"/>
+		</Markers>
+		<Sticks>
+			<Stick MARKER1="hvlmarker1" MARKER2="hvlmarker2" RGB1="255 164 0" RGB2="255 164 0"/>
+			<Stick MARKER1="hvlmarker1" MARKER2="hvlmarker3" RGB1="255 164 0" RGB2="255 164 0"/>
+			<Stick MARKER1="hvlmarker2" MARKER2="hvlmarker3" RGB1="255 164 0" RGB2="255 164 0"/>
+		</Sticks>
+	</MarkerSet>
+	<TargetSet>
+		<Targets>
+			<TargetLocalPointToWorldPoint COVARIANCE="1 0 0 0 1 0 0 0 1" FILL-GAPS="false" GAUSSIAN="true" HIDDEN="false" MARKER="hvlmarker1" OPACITY="255" POSITION="'hvlmarker_hvlmarker1_x' 'hvlmarker_hvlmarker1_y' 'hvlmarker_hvlmarker1_z'" RGB="93 93 93" SEGMENT="hvlmarker" WEIGHT="1" DRAW-STYLE="None">
+				<TargetLocalPointToWorldPointTemplate COVARIANCE="1 0 0 0 1 0 0 0 1"/>
+			</TargetLocalPointToWorldPoint>
+			<TargetLocalPointToWorldPoint COVARIANCE="1 0 0 0 1 0 0 0 1" FILL-GAPS="false" GAUSSIAN="true" HIDDEN="false" MARKER="hvlmarker2" OPACITY="255" POSITION="'hvlmarker_hvlmarker2_x' 'hvlmarker_hvlmarker2_y' 'hvlmarker_hvlmarker2_z'" RGB="93 93 93" SEGMENT="hvlmarker" WEIGHT="1" DRAW-STYLE="None">
+				<TargetLocalPointToWorldPointTemplate COVARIANCE="1 0 0 0 1 0 0 0 1"/>
+			</TargetLocalPointToWorldPoint>
+			<TargetLocalPointToWorldPoint COVARIANCE="1 0 0 0 1 0 0 0 1" FILL-GAPS="false" GAUSSIAN="true" HIDDEN="false" MARKER="hvlmarker3" OPACITY="255" POSITION="'hvlmarker_hvlmarker3_x' 'hvlmarker_hvlmarker3_y' 'hvlmarker_hvlmarker3_z'" RGB="93 93 93" SEGMENT="hvlmarker" WEIGHT="1" DRAW-STYLE="None">
+				<TargetLocalPointToWorldPointTemplate COVARIANCE="1 0 0 0 1 0 0 0 1"/>
+			</TargetLocalPointToWorldPoint>
+		</Targets>
+	</TargetSet>
+</KinematicModel>
+

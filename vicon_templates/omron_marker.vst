@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<KinematicModel MODEL="omron_marker" VERSION="3.2">
+	<Parameters>
+		<Parameter NAME="omarker_omarker1_x" VALUE="-0" PRIOR="-0" HIDDEN="true"/>
+		<Parameter NAME="omarker_omarker1_y" VALUE="0" PRIOR="0" HIDDEN="true"/>
+		<Parameter NAME="omarker_omarker1_z" VALUE="0" PRIOR="0" HIDDEN="true"/>
+		<Parameter NAME="omarker_omarker2_x" VALUE="0" PRIOR="0" HIDDEN="true"/>
+		<Parameter NAME="omarker_omarker2_y" VALUE="0" PRIOR="0" HIDDEN="true"/>
+		<Parameter NAME="omarker_omarker2_z" VALUE="-166.64657592773438" PRIOR="-166.64657592773438" HIDDEN="true"/>
+		<Parameter NAME="omarker_omarker3_x" VALUE="-9.7144514654701197e-17" PRIOR="-9.7144514654701197e-17" HIDDEN="true"/>
+		<Parameter NAME="omarker_omarker3_y" VALUE="168.69633483886719" PRIOR="168.69633483886719" HIDDEN="true"/>
+		<Parameter NAME="omarker_omarker3_z" VALUE="-0.061919916421175003" PRIOR="-0.061919916421175003" HIDDEN="true"/>
+		<Parameter NAME="omarker_omarker4_x" VALUE="-2.2231004238128662" PRIOR="-2.2231004238128662" HIDDEN="true"/>
+		<Parameter NAME="omarker_omarker4_y" VALUE="169.70176696777344" PRIOR="169.70176696777344" HIDDEN="true"/>
+		<Parameter NAME="omarker_omarker4_z" VALUE="-167.22335815429688" PRIOR="-167.22335815429688" HIDDEN="true"/>
+	</Parameters>
+	<Skeleton RGB="93 93 93">
+		<Segment NAME="omarker" OPACITY="255" BOUNDS="-16.6646576 -16.6646576 -166.646576 16.6646576 16.6646576 0" MASS="0" MASS-CENTRE="0 0 0" INERTIA="0 0 0" RGB="255 164 0" HIDDEN="false" DRAW-END-RATIO="1" DRAW-HEIGHT="0.5" DRAW-TWIST="0" DRAW-WIDTH="0.5" DRAW-STYLE="box" DRAW-SHADING="shaded-smooth">
+			<JointFree NAME="World_omarker" PRE-ORIENTATION="0 0 0" PRE-POSITION="0 0 0" INVERSE-POST-ORIENTATION="0 0 0" INVERSE-POST-POSITION="0 0 0" MEAN="0 0 0 0 0 0" COVARIANCE="2.464900016784668 0 0 0 0 0 0 2.464900016784668 0 0 0 0 0 0 246.49000549316406 0 0 0 0 0 0 1000000 0 0 0 0 0 0 1000000 0 0 0 0 0 0 1000000" T="* * * * * *" SIGNS="+ + + + + +" RANGE-CENTRING-STATE="0 0 0 0 0 0" RANGE-MATRIX="29.60881233215332 0 0 0 0 0 0 29.60881233215332 0 0 0 0 0 0 29.60881233215332 0 0 0 0 0 0 100000000 0 0 0 0 0 0 100000000 0 0 0 0 0 0 100000000">
+				<JointTemplate MEAN="0 0 0 0 0 0" COVARIANCE="2.464900016784668 0 0 0 0 0 0 2.464900016784668 0 0 0 0 0 0 246.49000549316406 0 0 0 0 0 0 1000000 0 0 0 0 0 0 1000000 0 0 0 0 0 0 1000000" TPOSE-MEAN="0 0 0 0 0 0" TPOSE-COVARIANCE="0.10000000149011612 0 0 0 0 0 0 0.10000000149011612 0 0 0 0 0 0 0.10000000149011612 0 0 0 0 0 0 0.10000000149011612 0 0 0 0 0 0 0.10000000149011612 0 0 0 0 0 0 0.10000000149011612" PRE-ORIENTATION="0 0 0" PRE-POSITION="0 0 0" INVERSE-POST-ORIENTATION="0 0 0" INVERSE-POST-POSITION="0 0 0"/>
+			</JointFree>
+		</Segment>
+	</Skeleton>
+	<MarkerSet>
+		<Markers>
+			<Marker NAME="omarker1" RADIUS="12.5" RGB="255 164 0" STATUS="required" VIEW-ANGLE="0"/>
+			<Marker NAME="omarker2" RADIUS="12.5" RGB="255 164 0" STATUS="required" VIEW-ANGLE="0"/>
+			<Marker NAME="omarker3" RADIUS="12.5" RGB="255 164 0" STATUS="required" VIEW-ANGLE="0"/>
+			<Marker NAME="omarker4" RADIUS="12.5" RGB="255 164 0" STATUS="optional" VIEW-ANGLE="0"/>
+		</Markers>
+		<Sticks>
+			<Stick MARKER1="omarker1" MARKER2="omarker2" RGB1="255 164 0" RGB2="255 164 0"/>
+			<Stick MARKER1="omarker1" MARKER2="omarker3" RGB1="255 164 0" RGB2="255 164 0"/>
+			<Stick MARKER1="omarker1" MARKER2="omarker4" RGB1="255 164 0" RGB2="255 164 0"/>
+			<Stick MARKER1="omarker2" MARKER2="omarker3" RGB1="255 164 0" RGB2="255 164 0"/>
+			<Stick MARKER1="omarker2" MARKER2="omarker4" RGB1="255 164 0" RGB2="255 164 0"/>
+			<Stick MARKER1="omarker3" MARKER2="omarker4" RGB1="255 164 0" RGB2="255 164 0"/>
+		</Sticks>
+	</MarkerSet>
+	<TargetSet>
+		<Targets>
+			<TargetLocalPointToWorldPoint COVARIANCE="1 0 0 0 1 0 0 0 1" FILL-GAPS="false" GAUSSIAN="true" HIDDEN="false" MARKER="omarker1" OPACITY="255" POSITION="'omarker_omarker1_x' 'omarker_omarker1_y' 'omarker_omarker1_z'" RGB="93 93 93" SEGMENT="omarker" WEIGHT="1" DRAW-STYLE="None">
+				<TargetLocalPointToWorldPointTemplate COVARIANCE="1 0 0 0 1 0 0 0 1"/>
+			</TargetLocalPointToWorldPoint>
+			<TargetLocalPointToWorldPoint COVARIANCE="1 0 0 0 1 0 0 0 1" FILL-GAPS="false" GAUSSIAN="true" HIDDEN="false" MARKER="omarker2" OPACITY="255" POSITION="'omarker_omarker2_x' 'omarker_omarker2_y' 'omarker_omarker2_z'" RGB="93 93 93" SEGMENT="omarker" WEIGHT="1" DRAW-STYLE="None">
+				<TargetLocalPointToWorldPointTemplate COVARIANCE="1 0 0 0 1 0 0 0 1"/>
+			</TargetLocalPointToWorldPoint>
+			<TargetLocalPointToWorldPoint COVARIANCE="1 0 0 0 1 0 0 0 1" FILL-GAPS="false" GAUSSIAN="true" HIDDEN="false" MARKER="omarker3" OPACITY="255" POSITION="'omarker_omarker3_x' 'omarker_omarker3_y' 'omarker_omarker3_z'" RGB="93 93 93" SEGMENT="omarker" WEIGHT="1" DRAW-STYLE="None">
+				<TargetLocalPointToWorldPointTemplate COVARIANCE="1 0 0 0 1 0 0 0 1"/>
+			</TargetLocalPointToWorldPoint>
+			<TargetLocalPointToWorldPoint COVARIANCE="1 0 0 0 1 0 0 0 1" FILL-GAPS="false" GAUSSIAN="true" HIDDEN="false" MARKER="omarker4" OPACITY="255" POSITION="'omarker_omarker4_x' 'omarker_omarker4_y' 'omarker_omarker4_z'" RGB="93 93 93" SEGMENT="omarker" WEIGHT="1" DRAW-STYLE="None">
+				<TargetLocalPointToWorldPointTemplate COVARIANCE="1 0 0 0 1 0 0 0 1"/>
+			</TargetLocalPointToWorldPoint>
+		</Targets>
+	</TargetSet>
+</KinematicModel>
+
